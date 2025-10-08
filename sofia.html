@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Sofía ❤️</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            /* Fuente y color de fondo general */
+            margin: 0;
+            font-family: 'Georgia', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fce4ec; /* Rosa muy claro */
+            
+            /* Imagen de fondo (flores) */
+            /* Nota: Reemplaza 'URL_DE_UNA_IMAGEN_DE_FLORES' con la URL real de una imagen de flores si la subes a un servidor, 
+               o si no, el color rosa claro anterior servirá como fondo. */
+            /*
+            background-image: url('URL_DE_UNA_IMAGEN_DE_FLORES');
+            background-size: cover; 
+            background-position: center;
+            */
+            color: #880e4f; /* Color de texto rojo oscuro */
+            text-align: center;
+        }
+
+        .container {
+            /* Contenedor del mensaje para centrar y dar un poco de estilo */
+            padding: 30px 50px;
+            background-color: rgba(255, 255, 255, 0.85); /* Fondo blanco semi-transparente */
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(5px); /* Efecto de desenfoque en el fondo */
+            border: 3px solid #ff80ab; /* Borde rosa */
+        }
+
+        h1 {
+            /* Estilo del mensaje principal */
+            font-size: 4em; /* Letra grande */
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Sombra para el texto */
+            color: #d81b60; /* Rosa vibrante */
+        }
+        
+        p {
+            /* Estilo de texto adicional (opcional) */
+            font-size: 1.5em;
+            margin-top: 10px;
+            color: #ad1457; /* Rojo un poco más oscuro */
+        }
+
+        /* Pequeña animación de latido para el corazón */
+        h1::after {
+            content: '❤️';
+            display: inline-block;
+            margin-left: 10px;
+            animation: beat 0.5s infinite alternate;
+        }
+
+        @keyframes beat {
+            to {
+                transform: scale(1.1);
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sofía, te quiero</h1>
+        <p>¡Te quierooooo tantoooo!!</p>
+    </div>
+
+</body>
+</html>
